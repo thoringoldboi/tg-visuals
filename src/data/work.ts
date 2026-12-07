@@ -110,6 +110,7 @@ export const films: VideoItem[] = [
 
 /** Vertical clips / Shorts. Paste YouTube URLs here. */
 export const socialVideos: VideoItem[] = [
+  { url: 'https://youtube.com/shorts/2dep2keXkAo' },
   { url: 'https://youtube.com/shorts/qmxlGgqgvWk' },
   { url: 'https://youtube.com/shorts/_OguQLmdyxM' },
   { url: 'https://www.youtube.com/shorts/rbZB-QrkP6Q' },
@@ -117,7 +118,6 @@ export const socialVideos: VideoItem[] = [
   { url: 'https://youtube.com/shorts/4bGm2BYlBjs' },
   { url: 'https://youtube.com/shorts/fhtNdkecoG8', title: 'SGI Helmets - Brand Reel 2' },
   { url: 'https://www.youtube.com/shorts/Okr8_ePeAxE' },
-  { url: 'https://youtube.com/shorts/2dep2keXkAo' },
 ];
 
 export interface ResolvedVideo {
